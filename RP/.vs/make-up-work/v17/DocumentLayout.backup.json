@@ -1,0 +1,420 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28DEEEF8-9A36-46FC-AF74-B7C4EAC71D71}|task03\\ModelLib\\ModelLib.csproj|solutionrelative:task03\\modellib\\accountbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib.tests\\vector3tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\vector3tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib.tests\\point2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\point2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib.tests\\circle2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDE6FB5-2957-442A-9F91-F6B1EA72A446}|task02\\GeometryLib.Tests\\GeometryLib.Tests.csproj|solutionrelative:task02\\geometrylib.tests\\circle2dtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib\\point2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\point2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task02\\geometrylib\\circle2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D34864BB-B66E-4DC7-83F5-5CCC21BDF95D}|task02\\GeometryLib\\GeometryLib.csproj|solutionrelative:task02\\geometrylib\\circle2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task01\\stringlib.tests\\textutiltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A7E487-5269-4016-8F95-F92228BFE106}|task01\\StringLib.Tests\\StringLib.Tests.csproj|solutionrelative:task01\\stringlib.tests\\textutiltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task01\\stringlib\\textutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|solutionrelative:task01\\stringlib\\textutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib.tests\\phonenumbertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\phonenumbertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib.tests\\contacttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\contacttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task03\\modellib.tests\\accountbalancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C531497E-0142-4438-9702-8BE288EEA33E}|task03\\ModelLib.Tests\\ModelLib.Tests.csproj|solutionrelative:task03\\modellib.tests\\accountbalancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|c:\\users\\\u0432\u0430\u0435\u043D\\source\\repos\\rp\\task01\\stringlib\\stringlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C0222D54-4E46-4746-B620-705BE9777073}|task01\\StringLib\\StringLib.csproj|solutionrelative:task01\\stringlib\\stringlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 288,
+          "SelectedChildIndex": 42,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Point2DTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Point2DTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:51:03.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountBalance.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\AccountBalance.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\AccountBalance.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\AccountBalance.cs",
+              "RelativeToolTip": "task03\\ModelLib\\AccountBalance.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwB8AAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:49:06.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vector3Tests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Vector3Tests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Vector3Tests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Vector3Tests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Vector3Tests.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAkwHUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:16:48.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Circle2DTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Circle2DTests.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib.Tests\\Circle2DTests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib.Tests\\Circle2DTests.cs",
+              "RelativeToolTip": "task02\\GeometryLib.Tests\\Circle2DTests.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAIwAIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T16:06:08.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Point2D.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Point2D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Point2D.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Point2D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Point2D.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:49:16.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Vector3.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Vector3.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Vector3.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Vector3.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Vector3.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:13:53.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Circle2D.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Circle2D.cs",
+              "RelativeDocumentMoniker": "task02\\GeometryLib\\Circle2D.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task02\\GeometryLib\\Circle2D.cs",
+              "RelativeToolTip": "task02\\GeometryLib\\Circle2D.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:47:59.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\Contact.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\Contact.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\Contact.cs",
+              "RelativeToolTip": "task03\\ModelLib\\Contact.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:28:35.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib\\PhoneNumber.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib\\PhoneNumber.cs",
+              "RelativeToolTip": "task03\\ModelLib\\PhoneNumber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T20:52:24.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TextUtilTest.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib.Tests\\TextUtilTest.cs",
+              "RelativeDocumentMoniker": "task01\\StringLib.Tests\\TextUtilTest.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib.Tests\\TextUtilTest.cs",
+              "RelativeToolTip": "task01\\StringLib.Tests\\TextUtilTest.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAmwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:19:21.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TextUtil.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib\\TextUtil.cs",
+              "RelativeDocumentMoniker": "task01\\StringLib\\TextUtil.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib\\TextUtil.cs",
+              "RelativeToolTip": "task01\\StringLib\\TextUtil.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T16:17:48.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhoneNumberTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\PhoneNumberTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:16:34.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContactTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\ContactTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\ContactTests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\ContactTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\ContactTests.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T15:16:45.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountBalanceTests.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "RelativeDocumentMoniker": "task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "RelativeToolTip": "task03\\ModelLib.Tests\\AccountBalanceTests.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAYwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T19:30:02.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StringLib.csproj",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib\\StringLib.csproj",
+              "RelativeDocumentMoniker": "task01\\StringLib\\StringLib.csproj",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0435\u043D\\source\\repos\\RP\\task01\\StringLib\\StringLib.csproj",
+              "RelativeToolTip": "task01\\StringLib\\StringLib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-28T17:35:51.138Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 112,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
